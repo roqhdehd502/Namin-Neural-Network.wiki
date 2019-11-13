@@ -1,0 +1,1 @@
+https://namu.wiki/w/%ED%94%84%EB%9E%AD%ED%81%B4%EB%A6%B0%20%ED%81%B4%EB%A6%B0%ED%84%B4
