@@ -1,1 +1,1 @@
-Welcome to the Franklin-Detecter wiki!
+Welcome to the NNN wiki!
