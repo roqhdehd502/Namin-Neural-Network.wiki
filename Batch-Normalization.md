@@ -1,0 +1,1 @@
+https://en.wikipedia.org/wiki/Batch_normalization
